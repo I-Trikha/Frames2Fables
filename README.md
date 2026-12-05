@@ -56,22 +56,6 @@ Generated Story
 
 ---
 
-## Repository Structure
-
-```
-FramesToFables
-│
-├── notebooks/
-├── src/
-├── outputs/
-├── images/
-├── docs/
-├── README.md
-├── requirements.txt
-└── LICENSE
-```
-
----
 
 ## Models Used
 
